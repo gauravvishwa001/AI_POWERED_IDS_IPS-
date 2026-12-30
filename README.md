@@ -42,3 +42,9 @@ Replace `eth0` with your network interface.
 - Only two detection rules
 - Spoofed source IPs could cause wrong blocks
 - AI explanations may be inaccurate
+
+# Here is screenshots for alerts and report.txt logs 
+
+<img width="1364" height="605" alt="Screenshot_2026-12-30_02_12_22" src="https://github.com/user-attachments/assets/cdcd2f23-2fc7-4408-bafd-396d042bd327" />
+<img width="1364" height="605" alt="Screenshot_2026-12-30_02_09_57" src="https://github.com/user-attachments/assets/081a3576-6597-450d-aac4-226aa9b6e61d" />
+
